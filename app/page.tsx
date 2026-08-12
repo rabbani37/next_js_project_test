@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="max-h-screen max-w-7xl mx-auto ">
 
-      <h1 className="text-xl font-medium">Hello NextJS</h1>
+      <h1 className="text-xl font-medium">Hello NextJS (Updated)</h1>
 
 
 
